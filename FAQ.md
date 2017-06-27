@@ -32,7 +32,7 @@ One of the following has occurred:
 The Triple Speed Ethernet (TSE) is incorrectly named.
 
 ### Solution
-Go to Qsys and rename the TSE name to `tse_mac`. Instructions could be found [here](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Configuring-Hardware)
+Go to Qsys and rename the TSE name to `tse_mac`. Instructions could be found [here](https://github.com/adwinying/lwIP-NIOSII/wiki/Configuring-Hardware)
 
 
 ## Make error (Rebuilding BSP)
@@ -72,7 +72,7 @@ Error has occurred when attempted to create Application + BSP in NIOS II SBT. In
 Shadow registers need to be added into SOPC file.
 
 ### Solution
-Refer to [this instruction](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Configuring-Hardware). Go to Qsys 
+Refer to [this instruction](https://github.com/adwinying/lwIP-NIOSII/wiki/Configuring-Hardware). Go to Qsys 
 and right click the `cpu` **> Edit > Advanced > Features** tab and set **Number of shadow register sets** to `1`. Save, generate and start compilation.
 
 
