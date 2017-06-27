@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. [Setting Up Each Project](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Setting-Up/)
+1. [Setting Up Each Project](https://github.com/adwinying/lwIP-NIOSII/wiki/Setting-Up/)
     * Pre-requisites
     * Setting up hardware (Quartus 13.1)
     * atk2-uIP
@@ -10,15 +10,15 @@
     * lwIP (no OS)
     * FreeRTOS-lwIP
 
-2. [Configuring Hardware using Qsys](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Configuring-Hardware/)
+2. [Configuring Hardware using Qsys](https://github.com/adwinying/lwIP-NIOSII/wiki/Configuring-Hardware/)
 
-3. [Testing TCP/IP Stack](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/Testing/)
+3. [Testing TCP/IP Stack](https://github.com/adwinying/lwIP-NIOSII/wiki/Testing/)
     * Pre-requisites (Packet structure)
     * Generating packets
     * Editing packets
     * Sending packets
 
-4. [Troubleshooting/Known Issues/Workarounds (FAQ)](https://github.com/adwinying/FreeLwIP-Nios-II/wiki/FAQ/)
+4. [Troubleshooting/Known Issues/Workarounds (FAQ)](https://github.com/adwinying/lwIP-NIOSII/wiki/FAQ/)
     * Filesystem import error in NIOS II SBT
     * TSE_MAC_BASE undefined
     * Make error (Rebuilding BSP)
