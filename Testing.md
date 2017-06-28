@@ -89,3 +89,17 @@ When a `ping` command is sent out, it firsts send an ARP packet to find out the 
 12. Done.
 
 ![Ostinato](http://i.imgur.com/osWO38w.png)
+
+## UDP
+To send UDP packets, execute the following command in a bash prompt in your client:
+```
+// Replace 172.24.11.32 with server's IP address
+// Replace 7 with the UDP port your server is listening to
+$ socat stdin udp4-sendto:172.24.11.32:7
+```
+
+### Sample output
+The first line is the input and the server returns the exact input as the output on the second line if it is an ECHO server:
+![UDP output](http://i.imgur.com/Cg1KcXR.png)
+You can also monitor the UDP packets in Wireshark:
+![Wireshark UDP](http://i.imgur.com/YJrIbuR.png)
