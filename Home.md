@@ -18,6 +18,7 @@
     * Editing packets
     * Sending packets
     * UDP packets
+    * UDP benchmarking
 
 4. [Troubleshooting/Known Issues/Workarounds (FAQ)](https://github.com/adwinying/lwIP-NIOSII/wiki/FAQ/)
     * Filesystem import error in NIOS II SBT
