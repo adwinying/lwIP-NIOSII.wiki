@@ -4,6 +4,7 @@
 * [Pre-requisites](#pre-requisites)
 * [atk2-uIP](#atk2-uip)
 * [atk2-TINET](#atk2-tinet)
+* [atk2-lwip](#atk2-lwip)
 * [lwIP (no OS)](#lwip-no-os)
 * [FreeRTOS-lwIP](#freertos-lwip)
 
@@ -59,6 +60,16 @@
 <br> ![TINET2](http://i.imgur.com/O7AZhbY.png)
 6. Done.
 
+## atk2-TINET
+0. Configure hardware using the files from `/atk2-lwip/FPGA/` using instructions from [Configuring FPGA Hardware](#configuring-fpga-hardware)
+1. Assuming you've cloned the files from [GitHub](https://github.com/adwinying/atk2-lwip), navigate to `atk-lwip/atk2-sc1/OBJ/lwip_test` in a Cygwin window
+2. If there are no C files in the directory (`*.c` or `*.o` extension), then type `./run.sh` and hit **Enter**
+<br> **Careful, this could overwrite existing files in `/OBJ/test_histogram`**
+3. Once completed, type `make run` and hit **Enter**
+4. Once you see `TOPPERS/ATK2-SC1 Release 1.3.2 for NIOS2_DEV_DE2_115(NIOS2)`, compilation has complete and program is loaded.
+5. When `lwIP ready` is seen in the logs then the program is ready to send/receive network packets.
+6. Done.
+
 ## lwIP (no OS)
 0. Configure hardware using the files from `/FreeLwIP-Nios-II/FPGA/` using instructions from [Configuring FPGA Hardware](#configuring-fpga-hardware)
 1. In Windows Start Menu, look for a program named **NIOS 13.1 Software Built Tools for Eclipse** (SBT) and launch program.
@@ -91,5 +102,5 @@ Waiting for DHCP IP address...IP address: 192.168.123.136
 ```
 15. Done.
 
-## FreeRTOS-lwIP
+## FreeRTOS-lwIP (Not working)
 Refer to [lwIP (no OS)](#lwip-no-os), and replace `lwIP_NIOS_II_Example` with `FreeLwIP`
