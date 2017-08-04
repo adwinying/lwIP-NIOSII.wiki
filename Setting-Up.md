@@ -60,7 +60,7 @@
 <br> ![TINET2](http://i.imgur.com/O7AZhbY.png)
 6. Done.
 
-## atk2-TINET
+## atk2-lwip
 0. Configure hardware using the files from `/atk2-lwip/FPGA/` using instructions from [Configuring FPGA Hardware](#configuring-fpga-hardware)
 1. Assuming you've cloned the files from [GitHub](https://github.com/adwinying/atk2-lwip), navigate to `atk-lwip/atk2-sc1/OBJ/lwip_test` in a Cygwin window
 2. If there are no C files in the directory (`*.c` or `*.o` extension), then type `./run.sh` and hit **Enter**
