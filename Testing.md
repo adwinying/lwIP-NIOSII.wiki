@@ -109,7 +109,7 @@ You can also monitor the UDP packets in Wireshark:
 ## UDP Benchmarking
 First run the UDP benchmarking program using the instructions [here](https://github.com/adwinying/lwIP-NIOSII/wiki/Setting-Up#atk2-lwip), instead of using `lwip_test` use `test_histogram_x` instead.
 
-Then, download the payload file [here](https://cl.ly/1I2j0n181t13). After that, open a Cygwin prompt at where the payload file is located and run the following command (replace [FPGA IP addr] with your FPGA's IP address: 
+Then, download the payload file [here](https://cl.ly/1I2j0n181t13). After that, open a Cygwin prompt at where the payload file is located and run the following command (replace [FPGA IP addr] with your FPGA's IP address): 
 ```
 while read -r line; do echo "$line"; sleep 0; done < payload.txt | nc -u [FPGA IP addr] 7
 ```
